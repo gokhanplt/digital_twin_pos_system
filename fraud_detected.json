@@ -1,0 +1,4 @@
+{"transaction_id": "trans_301112", "user_id": "user_0957", "amount": 2151.51, "status": "success", "timestamp": "2025-09-08T03:17:22.472235", "ip_address": "212.156.50.164", "is_fraudulent_flag": true}
+{"transaction_id": "trans_987287", "user_id": "user_0161", "amount": 6323.89, "status": "failed", "timestamp": "2025-09-08T03:45:34.614889", "ip_address": "212.156.23.234", "is_fraudulent_flag": true}
+{"transaction_id": "trans_244273", "user_id": "user_0677", "amount": 2298.31, "status": "failed", "timestamp": "2025-09-08T02:26:44.024190", "ip_address": "212.156.199.138", "is_fraudulent_flag": true}
+{"transaction_id": "trans_768042", "user_id": "user_0553", "amount": 8272.26, "status": "success", "timestamp": "2025-09-08T02:35:36.056809", "ip_address": "212.156.101.196", "is_fraudulent_flag": true}

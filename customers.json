@@ -1,0 +1,1000 @@
+{"user_id": "user_0001", "name": "User Name 1", "average_transaction_amount": 655.62, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0002", "name": "User Name 2", "average_transaction_amount": 183.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0003", "name": "User Name 3", "average_transaction_amount": 763.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0004", "name": "User Name 4", "average_transaction_amount": 595.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0005", "name": "User Name 5", "average_transaction_amount": 188.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0006", "name": "User Name 6", "average_transaction_amount": 903.59, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0007", "name": "User Name 7", "average_transaction_amount": 573.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0008", "name": "User Name 8", "average_transaction_amount": 61.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0009", "name": "User Name 9", "average_transaction_amount": 569.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0010", "name": "User Name 10", "average_transaction_amount": 431.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0011", "name": "User Name 11", "average_transaction_amount": 551.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0012", "name": "User Name 12", "average_transaction_amount": 281.86, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0013", "name": "User Name 13", "average_transaction_amount": 603.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0014", "name": "User Name 14", "average_transaction_amount": 695.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0015", "name": "User Name 15", "average_transaction_amount": 806.44, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0016", "name": "User Name 16", "average_transaction_amount": 960.47, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0017", "name": "User Name 17", "average_transaction_amount": 22.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0018", "name": "User Name 18", "average_transaction_amount": 272.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0019", "name": "User Name 19", "average_transaction_amount": 493.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0020", "name": "User Name 20", "average_transaction_amount": 474.0, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0021", "name": "User Name 21", "average_transaction_amount": 400.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0022", "name": "User Name 22", "average_transaction_amount": 388.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0023", "name": "User Name 23", "average_transaction_amount": 862.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0024", "name": "User Name 24", "average_transaction_amount": 855.62, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0025", "name": "User Name 25", "average_transaction_amount": 796.38, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0026", "name": "User Name 26", "average_transaction_amount": 123.12, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0027", "name": "User Name 27", "average_transaction_amount": 22.32, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0028", "name": "User Name 28", "average_transaction_amount": 281.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0029", "name": "User Name 29", "average_transaction_amount": 249.39, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0030", "name": "User Name 30", "average_transaction_amount": 564.01, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0031", "name": "User Name 31", "average_transaction_amount": 271.17, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0032", "name": "User Name 32", "average_transaction_amount": 329.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0033", "name": "User Name 33", "average_transaction_amount": 338.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0034", "name": "User Name 34", "average_transaction_amount": 654.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0035", "name": "User Name 35", "average_transaction_amount": 238.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0036", "name": "User Name 36", "average_transaction_amount": 776.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0037", "name": "User Name 37", "average_transaction_amount": 988.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0038", "name": "User Name 38", "average_transaction_amount": 238.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0039", "name": "User Name 39", "average_transaction_amount": 308.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0040", "name": "User Name 40", "average_transaction_amount": 632.79, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0041", "name": "User Name 41", "average_transaction_amount": 234.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0042", "name": "User Name 42", "average_transaction_amount": 314.49, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0043", "name": "User Name 43", "average_transaction_amount": 449.68, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0044", "name": "User Name 44", "average_transaction_amount": 95.07, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0045", "name": "User Name 45", "average_transaction_amount": 516.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0046", "name": "User Name 46", "average_transaction_amount": 921.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0047", "name": "User Name 47", "average_transaction_amount": 412.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0048", "name": "User Name 48", "average_transaction_amount": 671.49, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0049", "name": "User Name 49", "average_transaction_amount": 923.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0050", "name": "User Name 50", "average_transaction_amount": 295.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0051", "name": "User Name 51", "average_transaction_amount": 466.64, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0052", "name": "User Name 52", "average_transaction_amount": 876.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0053", "name": "User Name 53", "average_transaction_amount": 372.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0054", "name": "User Name 54", "average_transaction_amount": 365.08, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0055", "name": "User Name 55", "average_transaction_amount": 558.72, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0056", "name": "User Name 56", "average_transaction_amount": 58.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0057", "name": "User Name 57", "average_transaction_amount": 696.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0058", "name": "User Name 58", "average_transaction_amount": 886.93, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0059", "name": "User Name 59", "average_transaction_amount": 417.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0060", "name": "User Name 60", "average_transaction_amount": 206.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0061", "name": "User Name 61", "average_transaction_amount": 433.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0062", "name": "User Name 62", "average_transaction_amount": 987.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0063", "name": "User Name 63", "average_transaction_amount": 532.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0064", "name": "User Name 64", "average_transaction_amount": 426.92, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0065", "name": "User Name 65", "average_transaction_amount": 812.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0066", "name": "User Name 66", "average_transaction_amount": 211.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0067", "name": "User Name 67", "average_transaction_amount": 88.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0068", "name": "User Name 68", "average_transaction_amount": 708.11, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0069", "name": "User Name 69", "average_transaction_amount": 800.64, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0070", "name": "User Name 70", "average_transaction_amount": 585.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0071", "name": "User Name 71", "average_transaction_amount": 52.63, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0072", "name": "User Name 72", "average_transaction_amount": 512.92, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0073", "name": "User Name 73", "average_transaction_amount": 131.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0074", "name": "User Name 74", "average_transaction_amount": 677.05, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0075", "name": "User Name 75", "average_transaction_amount": 217.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0076", "name": "User Name 76", "average_transaction_amount": 392.41, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0077", "name": "User Name 77", "average_transaction_amount": 92.4, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0078", "name": "User Name 78", "average_transaction_amount": 866.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0079", "name": "User Name 79", "average_transaction_amount": 269.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0080", "name": "User Name 80", "average_transaction_amount": 705.05, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0081", "name": "User Name 81", "average_transaction_amount": 806.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0082", "name": "User Name 82", "average_transaction_amount": 828.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0083", "name": "User Name 83", "average_transaction_amount": 21.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0084", "name": "User Name 84", "average_transaction_amount": 152.91, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0085", "name": "User Name 85", "average_transaction_amount": 900.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0086", "name": "User Name 86", "average_transaction_amount": 286.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0087", "name": "User Name 87", "average_transaction_amount": 311.76, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0088", "name": "User Name 88", "average_transaction_amount": 435.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0089", "name": "User Name 89", "average_transaction_amount": 722.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0090", "name": "User Name 90", "average_transaction_amount": 113.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0091", "name": "User Name 91", "average_transaction_amount": 36.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0092", "name": "User Name 92", "average_transaction_amount": 370.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0093", "name": "User Name 93", "average_transaction_amount": 522.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0094", "name": "User Name 94", "average_transaction_amount": 922.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0095", "name": "User Name 95", "average_transaction_amount": 388.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0096", "name": "User Name 96", "average_transaction_amount": 359.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0097", "name": "User Name 97", "average_transaction_amount": 400.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0098", "name": "User Name 98", "average_transaction_amount": 242.92, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0099", "name": "User Name 99", "average_transaction_amount": 916.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0100", "name": "User Name 100", "average_transaction_amount": 668.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0101", "name": "User Name 101", "average_transaction_amount": 615.83, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0102", "name": "User Name 102", "average_transaction_amount": 490.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0103", "name": "User Name 103", "average_transaction_amount": 46.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0104", "name": "User Name 104", "average_transaction_amount": 297.55, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0105", "name": "User Name 105", "average_transaction_amount": 722.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0106", "name": "User Name 106", "average_transaction_amount": 637.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0107", "name": "User Name 107", "average_transaction_amount": 700.43, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0108", "name": "User Name 108", "average_transaction_amount": 113.39, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0109", "name": "User Name 109", "average_transaction_amount": 528.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0110", "name": "User Name 110", "average_transaction_amount": 813.78, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0111", "name": "User Name 111", "average_transaction_amount": 373.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0112", "name": "User Name 112", "average_transaction_amount": 702.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0113", "name": "User Name 113", "average_transaction_amount": 824.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0114", "name": "User Name 114", "average_transaction_amount": 261.28, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0115", "name": "User Name 115", "average_transaction_amount": 236.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0116", "name": "User Name 116", "average_transaction_amount": 534.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0117", "name": "User Name 117", "average_transaction_amount": 603.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0118", "name": "User Name 118", "average_transaction_amount": 80.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0119", "name": "User Name 119", "average_transaction_amount": 885.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0120", "name": "User Name 120", "average_transaction_amount": 30.88, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0121", "name": "User Name 121", "average_transaction_amount": 319.8, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0122", "name": "User Name 122", "average_transaction_amount": 226.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0123", "name": "User Name 123", "average_transaction_amount": 890.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0124", "name": "User Name 124", "average_transaction_amount": 150.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0125", "name": "User Name 125", "average_transaction_amount": 582.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0126", "name": "User Name 126", "average_transaction_amount": 29.3, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0127", "name": "User Name 127", "average_transaction_amount": 919.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0128", "name": "User Name 128", "average_transaction_amount": 68.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0129", "name": "User Name 129", "average_transaction_amount": 678.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0130", "name": "User Name 130", "average_transaction_amount": 743.94, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0131", "name": "User Name 131", "average_transaction_amount": 497.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0132", "name": "User Name 132", "average_transaction_amount": 968.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0133", "name": "User Name 133", "average_transaction_amount": 899.97, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0134", "name": "User Name 134", "average_transaction_amount": 822.86, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0135", "name": "User Name 135", "average_transaction_amount": 340.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0136", "name": "User Name 136", "average_transaction_amount": 850.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0137", "name": "User Name 137", "average_transaction_amount": 617.24, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0138", "name": "User Name 138", "average_transaction_amount": 551.39, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0139", "name": "User Name 139", "average_transaction_amount": 700.71, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0140", "name": "User Name 140", "average_transaction_amount": 717.26, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0141", "name": "User Name 141", "average_transaction_amount": 34.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0142", "name": "User Name 142", "average_transaction_amount": 315.39, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0143", "name": "User Name 143", "average_transaction_amount": 66.1, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0144", "name": "User Name 144", "average_transaction_amount": 779.64, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0145", "name": "User Name 145", "average_transaction_amount": 725.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0146", "name": "User Name 146", "average_transaction_amount": 368.61, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0147", "name": "User Name 147", "average_transaction_amount": 673.89, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0148", "name": "User Name 148", "average_transaction_amount": 950.71, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0149", "name": "User Name 149", "average_transaction_amount": 178.86, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0150", "name": "User Name 150", "average_transaction_amount": 661.56, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0151", "name": "User Name 151", "average_transaction_amount": 886.92, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0152", "name": "User Name 152", "average_transaction_amount": 948.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0153", "name": "User Name 153", "average_transaction_amount": 445.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0154", "name": "User Name 154", "average_transaction_amount": 369.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0155", "name": "User Name 155", "average_transaction_amount": 127.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0156", "name": "User Name 156", "average_transaction_amount": 76.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0157", "name": "User Name 157", "average_transaction_amount": 795.11, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0158", "name": "User Name 158", "average_transaction_amount": 683.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0159", "name": "User Name 159", "average_transaction_amount": 232.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0160", "name": "User Name 160", "average_transaction_amount": 859.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0161", "name": "User Name 161", "average_transaction_amount": 526.19, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0162", "name": "User Name 162", "average_transaction_amount": 86.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0163", "name": "User Name 163", "average_transaction_amount": 367.3, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0164", "name": "User Name 164", "average_transaction_amount": 754.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0165", "name": "User Name 165", "average_transaction_amount": 883.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0166", "name": "User Name 166", "average_transaction_amount": 335.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0167", "name": "User Name 167", "average_transaction_amount": 733.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0168", "name": "User Name 168", "average_transaction_amount": 892.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0169", "name": "User Name 169", "average_transaction_amount": 766.94, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0170", "name": "User Name 170", "average_transaction_amount": 657.41, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0171", "name": "User Name 171", "average_transaction_amount": 394.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0172", "name": "User Name 172", "average_transaction_amount": 236.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0173", "name": "User Name 173", "average_transaction_amount": 617.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0174", "name": "User Name 174", "average_transaction_amount": 225.39, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0175", "name": "User Name 175", "average_transaction_amount": 986.6, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0176", "name": "User Name 176", "average_transaction_amount": 945.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0177", "name": "User Name 177", "average_transaction_amount": 22.26, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0178", "name": "User Name 178", "average_transaction_amount": 818.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0179", "name": "User Name 179", "average_transaction_amount": 953.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0180", "name": "User Name 180", "average_transaction_amount": 82.71, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0181", "name": "User Name 181", "average_transaction_amount": 409.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0182", "name": "User Name 182", "average_transaction_amount": 450.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0183", "name": "User Name 183", "average_transaction_amount": 210.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0184", "name": "User Name 184", "average_transaction_amount": 437.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0185", "name": "User Name 185", "average_transaction_amount": 855.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0186", "name": "User Name 186", "average_transaction_amount": 437.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0187", "name": "User Name 187", "average_transaction_amount": 140.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0188", "name": "User Name 188", "average_transaction_amount": 463.55, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0189", "name": "User Name 189", "average_transaction_amount": 950.7, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0190", "name": "User Name 190", "average_transaction_amount": 573.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0191", "name": "User Name 191", "average_transaction_amount": 187.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0192", "name": "User Name 192", "average_transaction_amount": 531.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0193", "name": "User Name 193", "average_transaction_amount": 149.01, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0194", "name": "User Name 194", "average_transaction_amount": 627.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0195", "name": "User Name 195", "average_transaction_amount": 949.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0196", "name": "User Name 196", "average_transaction_amount": 547.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0197", "name": "User Name 197", "average_transaction_amount": 372.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0198", "name": "User Name 198", "average_transaction_amount": 537.63, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0199", "name": "User Name 199", "average_transaction_amount": 617.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0200", "name": "User Name 200", "average_transaction_amount": 458.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0201", "name": "User Name 201", "average_transaction_amount": 387.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0202", "name": "User Name 202", "average_transaction_amount": 635.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0203", "name": "User Name 203", "average_transaction_amount": 590.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0204", "name": "User Name 204", "average_transaction_amount": 702.05, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0205", "name": "User Name 205", "average_transaction_amount": 323.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0206", "name": "User Name 206", "average_transaction_amount": 687.66, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0207", "name": "User Name 207", "average_transaction_amount": 887.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0208", "name": "User Name 208", "average_transaction_amount": 374.93, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0209", "name": "User Name 209", "average_transaction_amount": 761.89, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0210", "name": "User Name 210", "average_transaction_amount": 468.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0211", "name": "User Name 211", "average_transaction_amount": 281.7, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0212", "name": "User Name 212", "average_transaction_amount": 805.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0213", "name": "User Name 213", "average_transaction_amount": 158.22, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0214", "name": "User Name 214", "average_transaction_amount": 193.25, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0215", "name": "User Name 215", "average_transaction_amount": 166.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0216", "name": "User Name 216", "average_transaction_amount": 67.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0217", "name": "User Name 217", "average_transaction_amount": 604.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0218", "name": "User Name 218", "average_transaction_amount": 879.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0219", "name": "User Name 219", "average_transaction_amount": 188.52, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0220", "name": "User Name 220", "average_transaction_amount": 327.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0221", "name": "User Name 221", "average_transaction_amount": 662.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0222", "name": "User Name 222", "average_transaction_amount": 388.27, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0223", "name": "User Name 223", "average_transaction_amount": 267.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0224", "name": "User Name 224", "average_transaction_amount": 382.7, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0225", "name": "User Name 225", "average_transaction_amount": 164.53, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0226", "name": "User Name 226", "average_transaction_amount": 567.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0227", "name": "User Name 227", "average_transaction_amount": 450.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0228", "name": "User Name 228", "average_transaction_amount": 920.97, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0229", "name": "User Name 229", "average_transaction_amount": 728.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0230", "name": "User Name 230", "average_transaction_amount": 332.76, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0231", "name": "User Name 231", "average_transaction_amount": 144.61, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0232", "name": "User Name 232", "average_transaction_amount": 543.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0233", "name": "User Name 233", "average_transaction_amount": 229.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0234", "name": "User Name 234", "average_transaction_amount": 780.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0235", "name": "User Name 235", "average_transaction_amount": 347.22, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0236", "name": "User Name 236", "average_transaction_amount": 129.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0237", "name": "User Name 237", "average_transaction_amount": 772.17, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0238", "name": "User Name 238", "average_transaction_amount": 192.38, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0239", "name": "User Name 239", "average_transaction_amount": 851.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0240", "name": "User Name 240", "average_transaction_amount": 924.72, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0241", "name": "User Name 241", "average_transaction_amount": 779.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0242", "name": "User Name 242", "average_transaction_amount": 753.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0243", "name": "User Name 243", "average_transaction_amount": 546.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0244", "name": "User Name 244", "average_transaction_amount": 694.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0245", "name": "User Name 245", "average_transaction_amount": 690.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0246", "name": "User Name 246", "average_transaction_amount": 424.1, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0247", "name": "User Name 247", "average_transaction_amount": 624.73, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0248", "name": "User Name 248", "average_transaction_amount": 179.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0249", "name": "User Name 249", "average_transaction_amount": 260.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0250", "name": "User Name 250", "average_transaction_amount": 213.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0251", "name": "User Name 251", "average_transaction_amount": 34.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0252", "name": "User Name 252", "average_transaction_amount": 878.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0253", "name": "User Name 253", "average_transaction_amount": 951.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0254", "name": "User Name 254", "average_transaction_amount": 111.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0255", "name": "User Name 255", "average_transaction_amount": 567.69, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0256", "name": "User Name 256", "average_transaction_amount": 982.56, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0257", "name": "User Name 257", "average_transaction_amount": 395.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0258", "name": "User Name 258", "average_transaction_amount": 121.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0259", "name": "User Name 259", "average_transaction_amount": 707.8, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0260", "name": "User Name 260", "average_transaction_amount": 214.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0261", "name": "User Name 261", "average_transaction_amount": 584.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0262", "name": "User Name 262", "average_transaction_amount": 700.66, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0263", "name": "User Name 263", "average_transaction_amount": 163.86, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0264", "name": "User Name 264", "average_transaction_amount": 629.75, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0265", "name": "User Name 265", "average_transaction_amount": 808.99, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0266", "name": "User Name 266", "average_transaction_amount": 352.55, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0267", "name": "User Name 267", "average_transaction_amount": 63.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0268", "name": "User Name 268", "average_transaction_amount": 46.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0269", "name": "User Name 269", "average_transaction_amount": 997.16, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0270", "name": "User Name 270", "average_transaction_amount": 440.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0271", "name": "User Name 271", "average_transaction_amount": 141.05, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0272", "name": "User Name 272", "average_transaction_amount": 929.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0273", "name": "User Name 273", "average_transaction_amount": 842.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0274", "name": "User Name 274", "average_transaction_amount": 877.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0275", "name": "User Name 275", "average_transaction_amount": 899.99, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0276", "name": "User Name 276", "average_transaction_amount": 327.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0277", "name": "User Name 277", "average_transaction_amount": 348.11, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0278", "name": "User Name 278", "average_transaction_amount": 588.93, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0279", "name": "User Name 279", "average_transaction_amount": 815.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0280", "name": "User Name 280", "average_transaction_amount": 360.23, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0281", "name": "User Name 281", "average_transaction_amount": 574.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0282", "name": "User Name 282", "average_transaction_amount": 760.66, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0283", "name": "User Name 283", "average_transaction_amount": 279.16, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0284", "name": "User Name 284", "average_transaction_amount": 124.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0285", "name": "User Name 285", "average_transaction_amount": 666.16, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0286", "name": "User Name 286", "average_transaction_amount": 274.93, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0287", "name": "User Name 287", "average_transaction_amount": 811.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0288", "name": "User Name 288", "average_transaction_amount": 298.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0289", "name": "User Name 289", "average_transaction_amount": 139.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0290", "name": "User Name 290", "average_transaction_amount": 704.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0291", "name": "User Name 291", "average_transaction_amount": 585.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0292", "name": "User Name 292", "average_transaction_amount": 326.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0293", "name": "User Name 293", "average_transaction_amount": 238.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0294", "name": "User Name 294", "average_transaction_amount": 40.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0295", "name": "User Name 295", "average_transaction_amount": 447.5, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0296", "name": "User Name 296", "average_transaction_amount": 269.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0297", "name": "User Name 297", "average_transaction_amount": 930.14, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0298", "name": "User Name 298", "average_transaction_amount": 124.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0299", "name": "User Name 299", "average_transaction_amount": 62.56, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0300", "name": "User Name 300", "average_transaction_amount": 950.51, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0301", "name": "User Name 301", "average_transaction_amount": 801.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0302", "name": "User Name 302", "average_transaction_amount": 345.56, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0303", "name": "User Name 303", "average_transaction_amount": 476.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0304", "name": "User Name 304", "average_transaction_amount": 51.49, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0305", "name": "User Name 305", "average_transaction_amount": 951.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0306", "name": "User Name 306", "average_transaction_amount": 740.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0307", "name": "User Name 307", "average_transaction_amount": 221.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0308", "name": "User Name 308", "average_transaction_amount": 373.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0309", "name": "User Name 309", "average_transaction_amount": 743.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0310", "name": "User Name 310", "average_transaction_amount": 787.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0311", "name": "User Name 311", "average_transaction_amount": 843.97, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0312", "name": "User Name 312", "average_transaction_amount": 541.51, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0313", "name": "User Name 313", "average_transaction_amount": 179.68, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0314", "name": "User Name 314", "average_transaction_amount": 913.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0315", "name": "User Name 315", "average_transaction_amount": 591.3, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0316", "name": "User Name 316", "average_transaction_amount": 519.92, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0317", "name": "User Name 317", "average_transaction_amount": 531.9, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0318", "name": "User Name 318", "average_transaction_amount": 33.71, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0319", "name": "User Name 319", "average_transaction_amount": 810.31, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0320", "name": "User Name 320", "average_transaction_amount": 646.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0321", "name": "User Name 321", "average_transaction_amount": 807.21, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0322", "name": "User Name 322", "average_transaction_amount": 556.67, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0323", "name": "User Name 323", "average_transaction_amount": 370.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0324", "name": "User Name 324", "average_transaction_amount": 43.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0325", "name": "User Name 325", "average_transaction_amount": 71.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0326", "name": "User Name 326", "average_transaction_amount": 116.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0327", "name": "User Name 327", "average_transaction_amount": 922.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0328", "name": "User Name 328", "average_transaction_amount": 505.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0329", "name": "User Name 329", "average_transaction_amount": 481.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0330", "name": "User Name 330", "average_transaction_amount": 163.27, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0331", "name": "User Name 331", "average_transaction_amount": 981.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0332", "name": "User Name 332", "average_transaction_amount": 820.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0333", "name": "User Name 333", "average_transaction_amount": 329.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0334", "name": "User Name 334", "average_transaction_amount": 518.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0335", "name": "User Name 335", "average_transaction_amount": 21.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0336", "name": "User Name 336", "average_transaction_amount": 585.2, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0337", "name": "User Name 337", "average_transaction_amount": 73.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0338", "name": "User Name 338", "average_transaction_amount": 377.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0339", "name": "User Name 339", "average_transaction_amount": 612.53, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0340", "name": "User Name 340", "average_transaction_amount": 831.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0341", "name": "User Name 341", "average_transaction_amount": 63.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0342", "name": "User Name 342", "average_transaction_amount": 709.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0343", "name": "User Name 343", "average_transaction_amount": 116.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0344", "name": "User Name 344", "average_transaction_amount": 525.41, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0345", "name": "User Name 345", "average_transaction_amount": 309.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0346", "name": "User Name 346", "average_transaction_amount": 632.55, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0347", "name": "User Name 347", "average_transaction_amount": 977.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0348", "name": "User Name 348", "average_transaction_amount": 905.61, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0349", "name": "User Name 349", "average_transaction_amount": 866.97, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0350", "name": "User Name 350", "average_transaction_amount": 985.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0351", "name": "User Name 351", "average_transaction_amount": 932.05, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0352", "name": "User Name 352", "average_transaction_amount": 603.02, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0353", "name": "User Name 353", "average_transaction_amount": 436.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0354", "name": "User Name 354", "average_transaction_amount": 629.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0355", "name": "User Name 355", "average_transaction_amount": 798.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0356", "name": "User Name 356", "average_transaction_amount": 821.52, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0357", "name": "User Name 357", "average_transaction_amount": 685.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0358", "name": "User Name 358", "average_transaction_amount": 879.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0359", "name": "User Name 359", "average_transaction_amount": 179.99, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0360", "name": "User Name 360", "average_transaction_amount": 522.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0361", "name": "User Name 361", "average_transaction_amount": 781.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0362", "name": "User Name 362", "average_transaction_amount": 662.86, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0363", "name": "User Name 363", "average_transaction_amount": 679.06, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0364", "name": "User Name 364", "average_transaction_amount": 526.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0365", "name": "User Name 365", "average_transaction_amount": 728.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0366", "name": "User Name 366", "average_transaction_amount": 425.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0367", "name": "User Name 367", "average_transaction_amount": 670.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0368", "name": "User Name 368", "average_transaction_amount": 219.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0369", "name": "User Name 369", "average_transaction_amount": 636.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0370", "name": "User Name 370", "average_transaction_amount": 503.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0371", "name": "User Name 371", "average_transaction_amount": 147.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0372", "name": "User Name 372", "average_transaction_amount": 329.47, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0373", "name": "User Name 373", "average_transaction_amount": 334.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0374", "name": "User Name 374", "average_transaction_amount": 248.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0375", "name": "User Name 375", "average_transaction_amount": 981.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0376", "name": "User Name 376", "average_transaction_amount": 488.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0377", "name": "User Name 377", "average_transaction_amount": 547.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0378", "name": "User Name 378", "average_transaction_amount": 620.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0379", "name": "User Name 379", "average_transaction_amount": 56.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0380", "name": "User Name 380", "average_transaction_amount": 494.1, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0381", "name": "User Name 381", "average_transaction_amount": 233.29, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0382", "name": "User Name 382", "average_transaction_amount": 61.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0383", "name": "User Name 383", "average_transaction_amount": 871.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0384", "name": "User Name 384", "average_transaction_amount": 323.97, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0385", "name": "User Name 385", "average_transaction_amount": 497.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0386", "name": "User Name 386", "average_transaction_amount": 239.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0387", "name": "User Name 387", "average_transaction_amount": 598.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0388", "name": "User Name 388", "average_transaction_amount": 95.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0389", "name": "User Name 389", "average_transaction_amount": 137.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0390", "name": "User Name 390", "average_transaction_amount": 575.82, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0391", "name": "User Name 391", "average_transaction_amount": 185.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0392", "name": "User Name 392", "average_transaction_amount": 679.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0393", "name": "User Name 393", "average_transaction_amount": 914.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0394", "name": "User Name 394", "average_transaction_amount": 36.67, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0395", "name": "User Name 395", "average_transaction_amount": 226.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0396", "name": "User Name 396", "average_transaction_amount": 765.16, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0397", "name": "User Name 397", "average_transaction_amount": 957.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0398", "name": "User Name 398", "average_transaction_amount": 410.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0399", "name": "User Name 399", "average_transaction_amount": 928.26, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0400", "name": "User Name 400", "average_transaction_amount": 709.86, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0401", "name": "User Name 401", "average_transaction_amount": 618.65, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0402", "name": "User Name 402", "average_transaction_amount": 63.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0403", "name": "User Name 403", "average_transaction_amount": 328.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0404", "name": "User Name 404", "average_transaction_amount": 882.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0405", "name": "User Name 405", "average_transaction_amount": 150.96, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0406", "name": "User Name 406", "average_transaction_amount": 315.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0407", "name": "User Name 407", "average_transaction_amount": 883.85, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0408", "name": "User Name 408", "average_transaction_amount": 158.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0409", "name": "User Name 409", "average_transaction_amount": 850.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0410", "name": "User Name 410", "average_transaction_amount": 984.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0411", "name": "User Name 411", "average_transaction_amount": 179.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0412", "name": "User Name 412", "average_transaction_amount": 95.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0413", "name": "User Name 413", "average_transaction_amount": 541.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0414", "name": "User Name 414", "average_transaction_amount": 473.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0415", "name": "User Name 415", "average_transaction_amount": 315.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0416", "name": "User Name 416", "average_transaction_amount": 889.69, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0417", "name": "User Name 417", "average_transaction_amount": 198.94, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0418", "name": "User Name 418", "average_transaction_amount": 821.05, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0419", "name": "User Name 419", "average_transaction_amount": 446.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0420", "name": "User Name 420", "average_transaction_amount": 635.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0421", "name": "User Name 421", "average_transaction_amount": 73.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0422", "name": "User Name 422", "average_transaction_amount": 946.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0423", "name": "User Name 423", "average_transaction_amount": 249.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0424", "name": "User Name 424", "average_transaction_amount": 253.73, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0425", "name": "User Name 425", "average_transaction_amount": 74.62, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0426", "name": "User Name 426", "average_transaction_amount": 381.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0427", "name": "User Name 427", "average_transaction_amount": 677.39, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0428", "name": "User Name 428", "average_transaction_amount": 927.87, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0429", "name": "User Name 429", "average_transaction_amount": 934.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0430", "name": "User Name 430", "average_transaction_amount": 914.29, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0431", "name": "User Name 431", "average_transaction_amount": 450.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0432", "name": "User Name 432", "average_transaction_amount": 170.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0433", "name": "User Name 433", "average_transaction_amount": 114.23, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0434", "name": "User Name 434", "average_transaction_amount": 223.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0435", "name": "User Name 435", "average_transaction_amount": 269.06, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0436", "name": "User Name 436", "average_transaction_amount": 112.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0437", "name": "User Name 437", "average_transaction_amount": 732.39, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0438", "name": "User Name 438", "average_transaction_amount": 800.21, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0439", "name": "User Name 439", "average_transaction_amount": 876.44, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0440", "name": "User Name 440", "average_transaction_amount": 339.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0441", "name": "User Name 441", "average_transaction_amount": 361.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0442", "name": "User Name 442", "average_transaction_amount": 715.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0443", "name": "User Name 443", "average_transaction_amount": 339.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0444", "name": "User Name 444", "average_transaction_amount": 344.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0445", "name": "User Name 445", "average_transaction_amount": 310.41, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0446", "name": "User Name 446", "average_transaction_amount": 715.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0447", "name": "User Name 447", "average_transaction_amount": 693.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0448", "name": "User Name 448", "average_transaction_amount": 321.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0449", "name": "User Name 449", "average_transaction_amount": 717.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0450", "name": "User Name 450", "average_transaction_amount": 78.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0451", "name": "User Name 451", "average_transaction_amount": 308.71, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0452", "name": "User Name 452", "average_transaction_amount": 796.47, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0453", "name": "User Name 453", "average_transaction_amount": 629.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0454", "name": "User Name 454", "average_transaction_amount": 609.99, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0455", "name": "User Name 455", "average_transaction_amount": 216.92, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0456", "name": "User Name 456", "average_transaction_amount": 639.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0457", "name": "User Name 457", "average_transaction_amount": 784.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0458", "name": "User Name 458", "average_transaction_amount": 583.92, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0459", "name": "User Name 459", "average_transaction_amount": 374.32, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0460", "name": "User Name 460", "average_transaction_amount": 849.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0461", "name": "User Name 461", "average_transaction_amount": 196.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0462", "name": "User Name 462", "average_transaction_amount": 773.84, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0463", "name": "User Name 463", "average_transaction_amount": 712.53, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0464", "name": "User Name 464", "average_transaction_amount": 695.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0465", "name": "User Name 465", "average_transaction_amount": 174.4, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0466", "name": "User Name 466", "average_transaction_amount": 753.98, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0467", "name": "User Name 467", "average_transaction_amount": 486.49, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0468", "name": "User Name 468", "average_transaction_amount": 782.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0469", "name": "User Name 469", "average_transaction_amount": 226.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0470", "name": "User Name 470", "average_transaction_amount": 789.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0471", "name": "User Name 471", "average_transaction_amount": 889.04, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0472", "name": "User Name 472", "average_transaction_amount": 557.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0473", "name": "User Name 473", "average_transaction_amount": 435.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0474", "name": "User Name 474", "average_transaction_amount": 152.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0475", "name": "User Name 475", "average_transaction_amount": 220.1, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0476", "name": "User Name 476", "average_transaction_amount": 172.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0477", "name": "User Name 477", "average_transaction_amount": 405.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0478", "name": "User Name 478", "average_transaction_amount": 289.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0479", "name": "User Name 479", "average_transaction_amount": 652.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0480", "name": "User Name 480", "average_transaction_amount": 837.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0481", "name": "User Name 481", "average_transaction_amount": 670.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0482", "name": "User Name 482", "average_transaction_amount": 563.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0483", "name": "User Name 483", "average_transaction_amount": 20.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0484", "name": "User Name 484", "average_transaction_amount": 79.22, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0485", "name": "User Name 485", "average_transaction_amount": 298.22, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0486", "name": "User Name 486", "average_transaction_amount": 153.77, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0487", "name": "User Name 487", "average_transaction_amount": 652.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0488", "name": "User Name 488", "average_transaction_amount": 149.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0489", "name": "User Name 489", "average_transaction_amount": 982.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0490", "name": "User Name 490", "average_transaction_amount": 882.99, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0491", "name": "User Name 491", "average_transaction_amount": 335.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0492", "name": "User Name 492", "average_transaction_amount": 537.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0493", "name": "User Name 493", "average_transaction_amount": 813.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0494", "name": "User Name 494", "average_transaction_amount": 51.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0495", "name": "User Name 495", "average_transaction_amount": 480.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0496", "name": "User Name 496", "average_transaction_amount": 725.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0497", "name": "User Name 497", "average_transaction_amount": 699.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0498", "name": "User Name 498", "average_transaction_amount": 843.89, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0499", "name": "User Name 499", "average_transaction_amount": 846.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0500", "name": "User Name 500", "average_transaction_amount": 575.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0501", "name": "User Name 501", "average_transaction_amount": 491.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0502", "name": "User Name 502", "average_transaction_amount": 314.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0503", "name": "User Name 503", "average_transaction_amount": 742.72, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0504", "name": "User Name 504", "average_transaction_amount": 741.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0505", "name": "User Name 505", "average_transaction_amount": 623.98, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0506", "name": "User Name 506", "average_transaction_amount": 817.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0507", "name": "User Name 507", "average_transaction_amount": 101.78, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0508", "name": "User Name 508", "average_transaction_amount": 884.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0509", "name": "User Name 509", "average_transaction_amount": 539.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0510", "name": "User Name 510", "average_transaction_amount": 596.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0511", "name": "User Name 511", "average_transaction_amount": 650.94, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0512", "name": "User Name 512", "average_transaction_amount": 779.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0513", "name": "User Name 513", "average_transaction_amount": 641.72, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0514", "name": "User Name 514", "average_transaction_amount": 351.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0515", "name": "User Name 515", "average_transaction_amount": 917.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0516", "name": "User Name 516", "average_transaction_amount": 847.26, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0517", "name": "User Name 517", "average_transaction_amount": 139.04, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0518", "name": "User Name 518", "average_transaction_amount": 641.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0519", "name": "User Name 519", "average_transaction_amount": 130.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0520", "name": "User Name 520", "average_transaction_amount": 946.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0521", "name": "User Name 521", "average_transaction_amount": 913.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0522", "name": "User Name 522", "average_transaction_amount": 194.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0523", "name": "User Name 523", "average_transaction_amount": 222.33, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0524", "name": "User Name 524", "average_transaction_amount": 862.45, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0525", "name": "User Name 525", "average_transaction_amount": 486.64, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0526", "name": "User Name 526", "average_transaction_amount": 663.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0527", "name": "User Name 527", "average_transaction_amount": 383.23, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0528", "name": "User Name 528", "average_transaction_amount": 620.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0529", "name": "User Name 529", "average_transaction_amount": 922.54, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0530", "name": "User Name 530", "average_transaction_amount": 211.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0531", "name": "User Name 531", "average_transaction_amount": 118.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0532", "name": "User Name 532", "average_transaction_amount": 108.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0533", "name": "User Name 533", "average_transaction_amount": 183.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0534", "name": "User Name 534", "average_transaction_amount": 751.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0535", "name": "User Name 535", "average_transaction_amount": 897.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0536", "name": "User Name 536", "average_transaction_amount": 198.9, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0537", "name": "User Name 537", "average_transaction_amount": 971.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0538", "name": "User Name 538", "average_transaction_amount": 614.92, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0539", "name": "User Name 539", "average_transaction_amount": 201.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0540", "name": "User Name 540", "average_transaction_amount": 657.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0541", "name": "User Name 541", "average_transaction_amount": 403.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0542", "name": "User Name 542", "average_transaction_amount": 791.62, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0543", "name": "User Name 543", "average_transaction_amount": 775.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0544", "name": "User Name 544", "average_transaction_amount": 933.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0545", "name": "User Name 545", "average_transaction_amount": 290.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0546", "name": "User Name 546", "average_transaction_amount": 331.13, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0547", "name": "User Name 547", "average_transaction_amount": 362.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0548", "name": "User Name 548", "average_transaction_amount": 594.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0549", "name": "User Name 549", "average_transaction_amount": 443.6, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0550", "name": "User Name 550", "average_transaction_amount": 259.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0551", "name": "User Name 551", "average_transaction_amount": 421.47, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0552", "name": "User Name 552", "average_transaction_amount": 882.42, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0553", "name": "User Name 553", "average_transaction_amount": 651.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0554", "name": "User Name 554", "average_transaction_amount": 691.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0555", "name": "User Name 555", "average_transaction_amount": 833.39, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0556", "name": "User Name 556", "average_transaction_amount": 409.45, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0557", "name": "User Name 557", "average_transaction_amount": 494.62, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0558", "name": "User Name 558", "average_transaction_amount": 279.84, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0559", "name": "User Name 559", "average_transaction_amount": 665.55, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0560", "name": "User Name 560", "average_transaction_amount": 702.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0561", "name": "User Name 561", "average_transaction_amount": 860.0, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0562", "name": "User Name 562", "average_transaction_amount": 41.23, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0563", "name": "User Name 563", "average_transaction_amount": 695.04, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0564", "name": "User Name 564", "average_transaction_amount": 759.51, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0565", "name": "User Name 565", "average_transaction_amount": 99.59, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0566", "name": "User Name 566", "average_transaction_amount": 525.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0567", "name": "User Name 567", "average_transaction_amount": 850.71, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0568", "name": "User Name 568", "average_transaction_amount": 536.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0569", "name": "User Name 569", "average_transaction_amount": 157.81, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0570", "name": "User Name 570", "average_transaction_amount": 753.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0571", "name": "User Name 571", "average_transaction_amount": 889.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0572", "name": "User Name 572", "average_transaction_amount": 881.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0573", "name": "User Name 573", "average_transaction_amount": 87.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0574", "name": "User Name 574", "average_transaction_amount": 725.65, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0575", "name": "User Name 575", "average_transaction_amount": 114.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0576", "name": "User Name 576", "average_transaction_amount": 778.93, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0577", "name": "User Name 577", "average_transaction_amount": 739.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0578", "name": "User Name 578", "average_transaction_amount": 443.22, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0579", "name": "User Name 579", "average_transaction_amount": 676.91, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0580", "name": "User Name 580", "average_transaction_amount": 212.74, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0581", "name": "User Name 581", "average_transaction_amount": 93.74, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0582", "name": "User Name 582", "average_transaction_amount": 133.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0583", "name": "User Name 583", "average_transaction_amount": 288.47, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0584", "name": "User Name 584", "average_transaction_amount": 831.63, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0585", "name": "User Name 585", "average_transaction_amount": 841.65, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0586", "name": "User Name 586", "average_transaction_amount": 124.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0587", "name": "User Name 587", "average_transaction_amount": 403.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0588", "name": "User Name 588", "average_transaction_amount": 436.44, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0589", "name": "User Name 589", "average_transaction_amount": 367.95, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0590", "name": "User Name 590", "average_transaction_amount": 702.37, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0591", "name": "User Name 591", "average_transaction_amount": 33.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0592", "name": "User Name 592", "average_transaction_amount": 456.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0593", "name": "User Name 593", "average_transaction_amount": 55.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0594", "name": "User Name 594", "average_transaction_amount": 99.39, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0595", "name": "User Name 595", "average_transaction_amount": 860.75, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0596", "name": "User Name 596", "average_transaction_amount": 389.49, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0597", "name": "User Name 597", "average_transaction_amount": 407.1, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0598", "name": "User Name 598", "average_transaction_amount": 765.05, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0599", "name": "User Name 599", "average_transaction_amount": 320.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0600", "name": "User Name 600", "average_transaction_amount": 743.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0601", "name": "User Name 601", "average_transaction_amount": 41.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0602", "name": "User Name 602", "average_transaction_amount": 338.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0603", "name": "User Name 603", "average_transaction_amount": 262.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0604", "name": "User Name 604", "average_transaction_amount": 448.05, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0605", "name": "User Name 605", "average_transaction_amount": 866.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0606", "name": "User Name 606", "average_transaction_amount": 818.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0607", "name": "User Name 607", "average_transaction_amount": 732.65, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0608", "name": "User Name 608", "average_transaction_amount": 284.1, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0609", "name": "User Name 609", "average_transaction_amount": 917.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0610", "name": "User Name 610", "average_transaction_amount": 503.48, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0611", "name": "User Name 611", "average_transaction_amount": 694.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0612", "name": "User Name 612", "average_transaction_amount": 398.29, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0613", "name": "User Name 613", "average_transaction_amount": 772.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0614", "name": "User Name 614", "average_transaction_amount": 492.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0615", "name": "User Name 615", "average_transaction_amount": 999.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0616", "name": "User Name 616", "average_transaction_amount": 110.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0617", "name": "User Name 617", "average_transaction_amount": 407.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0618", "name": "User Name 618", "average_transaction_amount": 832.52, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0619", "name": "User Name 619", "average_transaction_amount": 441.62, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0620", "name": "User Name 620", "average_transaction_amount": 28.43, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0621", "name": "User Name 621", "average_transaction_amount": 908.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0622", "name": "User Name 622", "average_transaction_amount": 415.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0623", "name": "User Name 623", "average_transaction_amount": 311.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0624", "name": "User Name 624", "average_transaction_amount": 777.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0625", "name": "User Name 625", "average_transaction_amount": 931.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0626", "name": "User Name 626", "average_transaction_amount": 437.39, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0627", "name": "User Name 627", "average_transaction_amount": 374.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0628", "name": "User Name 628", "average_transaction_amount": 686.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0629", "name": "User Name 629", "average_transaction_amount": 108.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0630", "name": "User Name 630", "average_transaction_amount": 778.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0631", "name": "User Name 631", "average_transaction_amount": 995.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0632", "name": "User Name 632", "average_transaction_amount": 508.31, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0633", "name": "User Name 633", "average_transaction_amount": 731.54, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0634", "name": "User Name 634", "average_transaction_amount": 116.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0635", "name": "User Name 635", "average_transaction_amount": 949.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0636", "name": "User Name 636", "average_transaction_amount": 296.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0637", "name": "User Name 637", "average_transaction_amount": 154.12, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0638", "name": "User Name 638", "average_transaction_amount": 816.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0639", "name": "User Name 639", "average_transaction_amount": 521.21, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0640", "name": "User Name 640", "average_transaction_amount": 356.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0641", "name": "User Name 641", "average_transaction_amount": 907.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0642", "name": "User Name 642", "average_transaction_amount": 696.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0643", "name": "User Name 643", "average_transaction_amount": 230.05, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0644", "name": "User Name 644", "average_transaction_amount": 824.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0645", "name": "User Name 645", "average_transaction_amount": 627.55, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0646", "name": "User Name 646", "average_transaction_amount": 409.38, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0647", "name": "User Name 647", "average_transaction_amount": 454.83, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0648", "name": "User Name 648", "average_transaction_amount": 726.94, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0649", "name": "User Name 649", "average_transaction_amount": 315.74, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0650", "name": "User Name 650", "average_transaction_amount": 628.55, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0651", "name": "User Name 651", "average_transaction_amount": 246.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0652", "name": "User Name 652", "average_transaction_amount": 60.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0653", "name": "User Name 653", "average_transaction_amount": 931.84, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0654", "name": "User Name 654", "average_transaction_amount": 641.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0655", "name": "User Name 655", "average_transaction_amount": 566.72, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0656", "name": "User Name 656", "average_transaction_amount": 459.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0657", "name": "User Name 657", "average_transaction_amount": 946.63, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0658", "name": "User Name 658", "average_transaction_amount": 205.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0659", "name": "User Name 659", "average_transaction_amount": 633.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0660", "name": "User Name 660", "average_transaction_amount": 843.49, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0661", "name": "User Name 661", "average_transaction_amount": 270.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0662", "name": "User Name 662", "average_transaction_amount": 516.99, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0663", "name": "User Name 663", "average_transaction_amount": 892.06, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0664", "name": "User Name 664", "average_transaction_amount": 716.31, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0665", "name": "User Name 665", "average_transaction_amount": 259.61, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0666", "name": "User Name 666", "average_transaction_amount": 133.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0667", "name": "User Name 667", "average_transaction_amount": 547.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0668", "name": "User Name 668", "average_transaction_amount": 315.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0669", "name": "User Name 669", "average_transaction_amount": 983.09, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0670", "name": "User Name 670", "average_transaction_amount": 571.79, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0671", "name": "User Name 671", "average_transaction_amount": 691.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0672", "name": "User Name 672", "average_transaction_amount": 800.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0673", "name": "User Name 673", "average_transaction_amount": 30.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0674", "name": "User Name 674", "average_transaction_amount": 21.89, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0675", "name": "User Name 675", "average_transaction_amount": 904.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0676", "name": "User Name 676", "average_transaction_amount": 400.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0677", "name": "User Name 677", "average_transaction_amount": 224.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0678", "name": "User Name 678", "average_transaction_amount": 873.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0679", "name": "User Name 679", "average_transaction_amount": 170.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0680", "name": "User Name 680", "average_transaction_amount": 99.27, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0681", "name": "User Name 681", "average_transaction_amount": 390.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0682", "name": "User Name 682", "average_transaction_amount": 152.63, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0683", "name": "User Name 683", "average_transaction_amount": 123.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0684", "name": "User Name 684", "average_transaction_amount": 166.51, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0685", "name": "User Name 685", "average_transaction_amount": 112.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0686", "name": "User Name 686", "average_transaction_amount": 45.57, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0687", "name": "User Name 687", "average_transaction_amount": 813.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0688", "name": "User Name 688", "average_transaction_amount": 457.46, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0689", "name": "User Name 689", "average_transaction_amount": 733.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0690", "name": "User Name 690", "average_transaction_amount": 342.4, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0691", "name": "User Name 691", "average_transaction_amount": 787.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0692", "name": "User Name 692", "average_transaction_amount": 903.35, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0693", "name": "User Name 693", "average_transaction_amount": 335.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0694", "name": "User Name 694", "average_transaction_amount": 940.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0695", "name": "User Name 695", "average_transaction_amount": 594.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0696", "name": "User Name 696", "average_transaction_amount": 904.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0697", "name": "User Name 697", "average_transaction_amount": 392.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0698", "name": "User Name 698", "average_transaction_amount": 759.92, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0699", "name": "User Name 699", "average_transaction_amount": 765.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0700", "name": "User Name 700", "average_transaction_amount": 877.91, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0701", "name": "User Name 701", "average_transaction_amount": 516.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0702", "name": "User Name 702", "average_transaction_amount": 675.53, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0703", "name": "User Name 703", "average_transaction_amount": 888.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0704", "name": "User Name 704", "average_transaction_amount": 876.65, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0705", "name": "User Name 705", "average_transaction_amount": 933.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0706", "name": "User Name 706", "average_transaction_amount": 886.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0707", "name": "User Name 707", "average_transaction_amount": 278.37, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0708", "name": "User Name 708", "average_transaction_amount": 450.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0709", "name": "User Name 709", "average_transaction_amount": 39.63, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0710", "name": "User Name 710", "average_transaction_amount": 146.8, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0711", "name": "User Name 711", "average_transaction_amount": 395.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0712", "name": "User Name 712", "average_transaction_amount": 294.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0713", "name": "User Name 713", "average_transaction_amount": 95.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0714", "name": "User Name 714", "average_transaction_amount": 667.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0715", "name": "User Name 715", "average_transaction_amount": 509.82, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0716", "name": "User Name 716", "average_transaction_amount": 323.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0717", "name": "User Name 717", "average_transaction_amount": 446.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0718", "name": "User Name 718", "average_transaction_amount": 129.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0719", "name": "User Name 719", "average_transaction_amount": 336.8, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0720", "name": "User Name 720", "average_transaction_amount": 754.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0721", "name": "User Name 721", "average_transaction_amount": 341.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0722", "name": "User Name 722", "average_transaction_amount": 716.6, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0723", "name": "User Name 723", "average_transaction_amount": 711.39, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0724", "name": "User Name 724", "average_transaction_amount": 559.23, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0725", "name": "User Name 725", "average_transaction_amount": 603.69, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0726", "name": "User Name 726", "average_transaction_amount": 731.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0727", "name": "User Name 727", "average_transaction_amount": 43.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0728", "name": "User Name 728", "average_transaction_amount": 693.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0729", "name": "User Name 729", "average_transaction_amount": 825.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0730", "name": "User Name 730", "average_transaction_amount": 848.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0731", "name": "User Name 731", "average_transaction_amount": 967.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0732", "name": "User Name 732", "average_transaction_amount": 971.28, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0733", "name": "User Name 733", "average_transaction_amount": 301.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0734", "name": "User Name 734", "average_transaction_amount": 192.45, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0735", "name": "User Name 735", "average_transaction_amount": 935.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0736", "name": "User Name 736", "average_transaction_amount": 142.9, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0737", "name": "User Name 737", "average_transaction_amount": 422.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0738", "name": "User Name 738", "average_transaction_amount": 144.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0739", "name": "User Name 739", "average_transaction_amount": 768.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0740", "name": "User Name 740", "average_transaction_amount": 963.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0741", "name": "User Name 741", "average_transaction_amount": 471.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0742", "name": "User Name 742", "average_transaction_amount": 499.39, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0743", "name": "User Name 743", "average_transaction_amount": 535.99, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0744", "name": "User Name 744", "average_transaction_amount": 128.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0745", "name": "User Name 745", "average_transaction_amount": 873.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0746", "name": "User Name 746", "average_transaction_amount": 895.57, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0747", "name": "User Name 747", "average_transaction_amount": 99.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0748", "name": "User Name 748", "average_transaction_amount": 189.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0749", "name": "User Name 749", "average_transaction_amount": 502.09, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0750", "name": "User Name 750", "average_transaction_amount": 336.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0751", "name": "User Name 751", "average_transaction_amount": 213.04, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0752", "name": "User Name 752", "average_transaction_amount": 828.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0753", "name": "User Name 753", "average_transaction_amount": 898.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0754", "name": "User Name 754", "average_transaction_amount": 725.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0755", "name": "User Name 755", "average_transaction_amount": 980.02, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0756", "name": "User Name 756", "average_transaction_amount": 408.4, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0757", "name": "User Name 757", "average_transaction_amount": 68.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0758", "name": "User Name 758", "average_transaction_amount": 726.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0759", "name": "User Name 759", "average_transaction_amount": 220.07, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0760", "name": "User Name 760", "average_transaction_amount": 501.86, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0761", "name": "User Name 761", "average_transaction_amount": 918.71, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0762", "name": "User Name 762", "average_transaction_amount": 525.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0763", "name": "User Name 763", "average_transaction_amount": 270.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0764", "name": "User Name 764", "average_transaction_amount": 611.33, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0765", "name": "User Name 765", "average_transaction_amount": 294.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0766", "name": "User Name 766", "average_transaction_amount": 718.61, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0767", "name": "User Name 767", "average_transaction_amount": 74.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0768", "name": "User Name 768", "average_transaction_amount": 330.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0769", "name": "User Name 769", "average_transaction_amount": 275.59, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0770", "name": "User Name 770", "average_transaction_amount": 762.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0771", "name": "User Name 771", "average_transaction_amount": 127.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0772", "name": "User Name 772", "average_transaction_amount": 828.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0773", "name": "User Name 773", "average_transaction_amount": 354.51, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0774", "name": "User Name 774", "average_transaction_amount": 875.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0775", "name": "User Name 775", "average_transaction_amount": 583.52, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0776", "name": "User Name 776", "average_transaction_amount": 895.6, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0777", "name": "User Name 777", "average_transaction_amount": 621.99, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0778", "name": "User Name 778", "average_transaction_amount": 832.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0779", "name": "User Name 779", "average_transaction_amount": 887.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0780", "name": "User Name 780", "average_transaction_amount": 248.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0781", "name": "User Name 781", "average_transaction_amount": 606.55, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0782", "name": "User Name 782", "average_transaction_amount": 976.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0783", "name": "User Name 783", "average_transaction_amount": 508.42, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0784", "name": "User Name 784", "average_transaction_amount": 627.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0785", "name": "User Name 785", "average_transaction_amount": 394.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0786", "name": "User Name 786", "average_transaction_amount": 730.53, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0787", "name": "User Name 787", "average_transaction_amount": 614.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0788", "name": "User Name 788", "average_transaction_amount": 817.3, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0789", "name": "User Name 789", "average_transaction_amount": 329.84, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0790", "name": "User Name 790", "average_transaction_amount": 879.17, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0791", "name": "User Name 791", "average_transaction_amount": 672.4, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0792", "name": "User Name 792", "average_transaction_amount": 53.52, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0793", "name": "User Name 793", "average_transaction_amount": 217.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0794", "name": "User Name 794", "average_transaction_amount": 403.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0795", "name": "User Name 795", "average_transaction_amount": 232.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0796", "name": "User Name 796", "average_transaction_amount": 606.79, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0797", "name": "User Name 797", "average_transaction_amount": 100.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0798", "name": "User Name 798", "average_transaction_amount": 579.75, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0799", "name": "User Name 799", "average_transaction_amount": 137.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0800", "name": "User Name 800", "average_transaction_amount": 716.03, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0801", "name": "User Name 801", "average_transaction_amount": 189.49, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0802", "name": "User Name 802", "average_transaction_amount": 974.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0803", "name": "User Name 803", "average_transaction_amount": 219.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0804", "name": "User Name 804", "average_transaction_amount": 782.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0805", "name": "User Name 805", "average_transaction_amount": 368.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0806", "name": "User Name 806", "average_transaction_amount": 575.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0807", "name": "User Name 807", "average_transaction_amount": 433.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0808", "name": "User Name 808", "average_transaction_amount": 566.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0809", "name": "User Name 809", "average_transaction_amount": 574.07, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0810", "name": "User Name 810", "average_transaction_amount": 378.09, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0811", "name": "User Name 811", "average_transaction_amount": 188.14, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0812", "name": "User Name 812", "average_transaction_amount": 565.65, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0813", "name": "User Name 813", "average_transaction_amount": 579.81, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0814", "name": "User Name 814", "average_transaction_amount": 62.11, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0815", "name": "User Name 815", "average_transaction_amount": 167.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0816", "name": "User Name 816", "average_transaction_amount": 240.67, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0817", "name": "User Name 817", "average_transaction_amount": 378.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0818", "name": "User Name 818", "average_transaction_amount": 317.15, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0819", "name": "User Name 819", "average_transaction_amount": 817.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0820", "name": "User Name 820", "average_transaction_amount": 62.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0821", "name": "User Name 821", "average_transaction_amount": 497.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0822", "name": "User Name 822", "average_transaction_amount": 254.98, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0823", "name": "User Name 823", "average_transaction_amount": 319.8, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0824", "name": "User Name 824", "average_transaction_amount": 936.48, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0825", "name": "User Name 825", "average_transaction_amount": 592.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0826", "name": "User Name 826", "average_transaction_amount": 29.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0827", "name": "User Name 827", "average_transaction_amount": 138.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0828", "name": "User Name 828", "average_transaction_amount": 414.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0829", "name": "User Name 829", "average_transaction_amount": 360.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0830", "name": "User Name 830", "average_transaction_amount": 82.88, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0831", "name": "User Name 831", "average_transaction_amount": 863.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0832", "name": "User Name 832", "average_transaction_amount": 496.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0833", "name": "User Name 833", "average_transaction_amount": 757.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0834", "name": "User Name 834", "average_transaction_amount": 132.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0835", "name": "User Name 835", "average_transaction_amount": 956.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0836", "name": "User Name 836", "average_transaction_amount": 136.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0837", "name": "User Name 837", "average_transaction_amount": 852.58, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0838", "name": "User Name 838", "average_transaction_amount": 930.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0839", "name": "User Name 839", "average_transaction_amount": 252.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0840", "name": "User Name 840", "average_transaction_amount": 665.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0841", "name": "User Name 841", "average_transaction_amount": 632.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0842", "name": "User Name 842", "average_transaction_amount": 673.26, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0843", "name": "User Name 843", "average_transaction_amount": 994.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0844", "name": "User Name 844", "average_transaction_amount": 743.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0845", "name": "User Name 845", "average_transaction_amount": 322.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0846", "name": "User Name 846", "average_transaction_amount": 453.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0847", "name": "User Name 847", "average_transaction_amount": 655.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0848", "name": "User Name 848", "average_transaction_amount": 780.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0849", "name": "User Name 849", "average_transaction_amount": 89.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0850", "name": "User Name 850", "average_transaction_amount": 106.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0851", "name": "User Name 851", "average_transaction_amount": 244.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0852", "name": "User Name 852", "average_transaction_amount": 632.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0853", "name": "User Name 853", "average_transaction_amount": 669.3, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0854", "name": "User Name 854", "average_transaction_amount": 48.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0855", "name": "User Name 855", "average_transaction_amount": 597.52, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0856", "name": "User Name 856", "average_transaction_amount": 699.38, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0857", "name": "User Name 857", "average_transaction_amount": 227.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0858", "name": "User Name 858", "average_transaction_amount": 299.63, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0859", "name": "User Name 859", "average_transaction_amount": 432.84, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0860", "name": "User Name 860", "average_transaction_amount": 313.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0861", "name": "User Name 861", "average_transaction_amount": 895.38, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0862", "name": "User Name 862", "average_transaction_amount": 773.41, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0863", "name": "User Name 863", "average_transaction_amount": 704.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0864", "name": "User Name 864", "average_transaction_amount": 336.41, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0865", "name": "User Name 865", "average_transaction_amount": 868.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0866", "name": "User Name 866", "average_transaction_amount": 286.09, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0867", "name": "User Name 867", "average_transaction_amount": 783.64, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0868", "name": "User Name 868", "average_transaction_amount": 582.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0869", "name": "User Name 869", "average_transaction_amount": 103.23, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0870", "name": "User Name 870", "average_transaction_amount": 658.89, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0871", "name": "User Name 871", "average_transaction_amount": 288.53, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0872", "name": "User Name 872", "average_transaction_amount": 141.42, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0873", "name": "User Name 873", "average_transaction_amount": 856.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0874", "name": "User Name 874", "average_transaction_amount": 403.13, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0875", "name": "User Name 875", "average_transaction_amount": 418.91, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0876", "name": "User Name 876", "average_transaction_amount": 849.97, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0877", "name": "User Name 877", "average_transaction_amount": 291.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0878", "name": "User Name 878", "average_transaction_amount": 848.01, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0879", "name": "User Name 879", "average_transaction_amount": 287.69, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0880", "name": "User Name 880", "average_transaction_amount": 205.27, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0881", "name": "User Name 881", "average_transaction_amount": 693.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0882", "name": "User Name 882", "average_transaction_amount": 534.15, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0883", "name": "User Name 883", "average_transaction_amount": 698.4, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0884", "name": "User Name 884", "average_transaction_amount": 692.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0885", "name": "User Name 885", "average_transaction_amount": 129.74, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0886", "name": "User Name 886", "average_transaction_amount": 298.34, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0887", "name": "User Name 887", "average_transaction_amount": 93.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0888", "name": "User Name 888", "average_transaction_amount": 963.19, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0889", "name": "User Name 889", "average_transaction_amount": 166.37, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0890", "name": "User Name 890", "average_transaction_amount": 547.76, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0891", "name": "User Name 891", "average_transaction_amount": 830.1, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0892", "name": "User Name 892", "average_transaction_amount": 628.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0893", "name": "User Name 893", "average_transaction_amount": 338.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0894", "name": "User Name 894", "average_transaction_amount": 701.85, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0895", "name": "User Name 895", "average_transaction_amount": 871.99, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0896", "name": "User Name 896", "average_transaction_amount": 782.26, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0897", "name": "User Name 897", "average_transaction_amount": 97.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0898", "name": "User Name 898", "average_transaction_amount": 218.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0899", "name": "User Name 899", "average_transaction_amount": 972.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0900", "name": "User Name 900", "average_transaction_amount": 624.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0901", "name": "User Name 901", "average_transaction_amount": 621.87, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0902", "name": "User Name 902", "average_transaction_amount": 763.93, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0903", "name": "User Name 903", "average_transaction_amount": 693.96, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0904", "name": "User Name 904", "average_transaction_amount": 299.24, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0905", "name": "User Name 905", "average_transaction_amount": 152.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0906", "name": "User Name 906", "average_transaction_amount": 616.3, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0907", "name": "User Name 907", "average_transaction_amount": 145.04, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0908", "name": "User Name 908", "average_transaction_amount": 959.81, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0909", "name": "User Name 909", "average_transaction_amount": 927.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0910", "name": "User Name 910", "average_transaction_amount": 94.41, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0911", "name": "User Name 911", "average_transaction_amount": 103.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0912", "name": "User Name 912", "average_transaction_amount": 607.83, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0913", "name": "User Name 913", "average_transaction_amount": 700.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0914", "name": "User Name 914", "average_transaction_amount": 111.46, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0915", "name": "User Name 915", "average_transaction_amount": 48.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0916", "name": "User Name 916", "average_transaction_amount": 962.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0917", "name": "User Name 917", "average_transaction_amount": 283.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0918", "name": "User Name 918", "average_transaction_amount": 434.36, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0919", "name": "User Name 919", "average_transaction_amount": 381.47, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0920", "name": "User Name 920", "average_transaction_amount": 939.28, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0921", "name": "User Name 921", "average_transaction_amount": 417.8, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0922", "name": "User Name 922", "average_transaction_amount": 381.78, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0923", "name": "User Name 923", "average_transaction_amount": 574.55, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0924", "name": "User Name 924", "average_transaction_amount": 868.16, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0925", "name": "User Name 925", "average_transaction_amount": 155.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0926", "name": "User Name 926", "average_transaction_amount": 524.27, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0927", "name": "User Name 927", "average_transaction_amount": 669.65, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0928", "name": "User Name 928", "average_transaction_amount": 690.2, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0929", "name": "User Name 929", "average_transaction_amount": 702.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0930", "name": "User Name 930", "average_transaction_amount": 51.29, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0931", "name": "User Name 931", "average_transaction_amount": 299.16, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0932", "name": "User Name 932", "average_transaction_amount": 280.89, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0933", "name": "User Name 933", "average_transaction_amount": 612.41, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0934", "name": "User Name 934", "average_transaction_amount": 181.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0935", "name": "User Name 935", "average_transaction_amount": 42.12, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0936", "name": "User Name 936", "average_transaction_amount": 629.73, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0937", "name": "User Name 937", "average_transaction_amount": 131.41, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0938", "name": "User Name 938", "average_transaction_amount": 764.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0939", "name": "User Name 939", "average_transaction_amount": 44.31, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0940", "name": "User Name 940", "average_transaction_amount": 129.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0941", "name": "User Name 941", "average_transaction_amount": 390.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0942", "name": "User Name 942", "average_transaction_amount": 474.27, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0943", "name": "User Name 943", "average_transaction_amount": 647.64, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0944", "name": "User Name 944", "average_transaction_amount": 247.35, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0945", "name": "User Name 945", "average_transaction_amount": 342.06, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0946", "name": "User Name 946", "average_transaction_amount": 857.0, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0947", "name": "User Name 947", "average_transaction_amount": 454.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0948", "name": "User Name 948", "average_transaction_amount": 245.38, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0949", "name": "User Name 949", "average_transaction_amount": 916.18, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0950", "name": "User Name 950", "average_transaction_amount": 251.29, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0951", "name": "User Name 951", "average_transaction_amount": 978.27, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0952", "name": "User Name 952", "average_transaction_amount": 718.13, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0953", "name": "User Name 953", "average_transaction_amount": 51.32, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0954", "name": "User Name 954", "average_transaction_amount": 464.64, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0955", "name": "User Name 955", "average_transaction_amount": 734.45, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0956", "name": "User Name 956", "average_transaction_amount": 516.07, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0957", "name": "User Name 957", "average_transaction_amount": 165.1, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0958", "name": "User Name 958", "average_transaction_amount": 72.56, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0959", "name": "User Name 959", "average_transaction_amount": 736.9, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0960", "name": "User Name 960", "average_transaction_amount": 701.22, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0961", "name": "User Name 961", "average_transaction_amount": 714.68, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0962", "name": "User Name 962", "average_transaction_amount": 982.96, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0963", "name": "User Name 963", "average_transaction_amount": 345.46, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0964", "name": "User Name 964", "average_transaction_amount": 201.33, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0965", "name": "User Name 965", "average_transaction_amount": 760.35, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0966", "name": "User Name 966", "average_transaction_amount": 882.21, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0967", "name": "User Name 967", "average_transaction_amount": 276.05, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0968", "name": "User Name 968", "average_transaction_amount": 143.89, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0969", "name": "User Name 969", "average_transaction_amount": 947.54, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0970", "name": "User Name 970", "average_transaction_amount": 330.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0971", "name": "User Name 971", "average_transaction_amount": 563.24, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0972", "name": "User Name 972", "average_transaction_amount": 752.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0973", "name": "User Name 973", "average_transaction_amount": 772.97, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0974", "name": "User Name 974", "average_transaction_amount": 962.25, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0975", "name": "User Name 975", "average_transaction_amount": 973.01, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0976", "name": "User Name 976", "average_transaction_amount": 480.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0977", "name": "User Name 977", "average_transaction_amount": 289.98, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0978", "name": "User Name 978", "average_transaction_amount": 724.0, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0979", "name": "User Name 979", "average_transaction_amount": 805.34, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0980", "name": "User Name 980", "average_transaction_amount": 759.95, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0981", "name": "User Name 981", "average_transaction_amount": 435.85, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0982", "name": "User Name 982", "average_transaction_amount": 461.7, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0983", "name": "User Name 983", "average_transaction_amount": 160.77, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0984", "name": "User Name 984", "average_transaction_amount": 938.19, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0985", "name": "User Name 985", "average_transaction_amount": 768.69, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_0986", "name": "User Name 986", "average_transaction_amount": 726.14, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0987", "name": "User Name 987", "average_transaction_amount": 69.44, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0988", "name": "User Name 988", "average_transaction_amount": 704.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0989", "name": "User Name 989", "average_transaction_amount": 852.74, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0990", "name": "User Name 990", "average_transaction_amount": 404.22, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0991", "name": "User Name 991", "average_transaction_amount": 107.53, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0992", "name": "User Name 992", "average_transaction_amount": 266.66, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0993", "name": "User Name 993", "average_transaction_amount": 553.55, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0994", "name": "User Name 994", "average_transaction_amount": 518.08, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0995", "name": "User Name 995", "average_transaction_amount": 725.23, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0996", "name": "User Name 996", "average_transaction_amount": 93.97, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0997", "name": "User Name 997", "average_transaction_amount": 78.5, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0998", "name": "User Name 998", "average_transaction_amount": 624.75, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
+{"user_id": "user_0999", "name": "User Name 999", "average_transaction_amount": 514.53, "normal_transaction_hours": [18, 19, 20, 21, 22, 23]}
+{"user_id": "user_1000", "name": "User Name 1000", "average_transaction_amount": 920.43, "normal_transaction_hours": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}
